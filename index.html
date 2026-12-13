@@ -417,7 +417,7 @@ document.getElementById("dirCount").textContent = bnNum(companies.length);
 document.getElementById("dir").insertAdjacentHTML("beforeend", companies.map(c => `
   <a href="#co-${c.id}">
     <span class="ic">${(c.logo2||c.logo)?`<img src="${c.logo2||c.logo}" alt="" style="width:30px;height:30px;border-radius:8px">`:`<svg><use href="#i-${c.id}"/></svg>`}</span>
-    <span><b>${esc(c.en)}</b><small>${esc(c.short)}</small></span>
+    <span><b>${esc(c.en)}</b><small>মাদিনা প্রতিষ্ঠান</small><small>${esc(c.short)}</small></span>
     <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
   </a>`).join(""));
 
@@ -425,7 +425,7 @@ document.getElementById("cos").innerHTML = companies.map(c => `
   <article class="co" id="co-${c.id}" style="--c:var(${c.color})">
     <div class="visual" style="--c:${c.raw}${c.banner?`;background-image:url(${c.banner});background-size:cover;background-position:center`:``}">
       <span class="big">${(c.logo2||c.logo)?`<img src="${c.logo2||c.logo}" alt="${esc(c.en)} logo" style="width:84px;height:84px;border-radius:20px">`:`<svg><use href="#i-${c.id}"/></svg>`}</span>
-      <div class="word">${esc(c.en)}<small>${esc(c.tagline)}</small></div>
+      <div class="word">${esc(c.en)}<small>মাদিনা প্রতিষ্ঠান</small><small>${esc(c.tagline)}</small></div>
     </div>
     <div class="body">
       <div class="body-top"><h3>${esc(c.bn)}</h3><span class="status ${c.url ? "live" : "soon"}">${c.url ? "Live" : "Coming soon"}</span></div>

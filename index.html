@@ -1,0 +1,455 @@
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=1">
+<meta name="theme-color" content="#0b2a5b">
+<title>MADINA GROUP</title>
+<meta name="claude:search" content="Corporate website for a Bangladeshi group of companies with four member businesses: IT services, a bazaar directory and market price service, an agro farm, and an online shop. Bengali-language page with a dark premium hero, gold accents, company showcase panels, mission and values, how the companies work together, and a WhatsApp contact form. A group holding company homepage.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;600;700;800&family=Hind+Siliguri:wght@300;400;500;600&family=Sora:wght@300;400;600;700&display=swap">
+<style>
+/* Layout: dark full-bleed hero with wordmark + stats, alternating company showcase panels, dark values band, hub diagram, split contact, dark footer */
+:root{
+  --bg:#f6f5f1; --surface:#ffffff; --fg:#111a17; --muted:#5b6661; --line:#e2e0d8;
+  --night:#07130f; --night-2:#0d1f19; --night-fg:#eef2ef; --night-muted:#9aaba3; --night-line:rgba(255,255,255,.10);
+  --gold:#c9a24a; --gold-soft:#e6cf94; --brand:#0f4d39;
+  --it:#3b5bdb; --market:#b7862a; --agro:#2b8a4e; --shop:#c2456d;--tomtom:#1f9d63;--estate:#6d4fc2;--construction:#d97706;
+  --display:"Anek Bangla","Hind Siliguri",system-ui,sans-serif;
+  --body:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+  --latin:"Sora","Hind Siliguri",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b1411; --surface:#111d19; --fg:#e8eeea; --muted:#9aaba3; --line:#1f2e28; --brand:#4cc08f;
+  --it:#8da2ff; --market:#e0b25a; --agro:#6ccb8d; --shop:#f38fae; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b1411; --surface:#111d19; --fg:#e8eeea; --muted:#9aaba3; --line:#1f2e28; --brand:#4cc08f;
+  --it:#8da2ff; --market:#e0b25a; --agro:#6ccb8d; --shop:#f38fae; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.18;text-wrap:balance;margin:0}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--latin);font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+
+/* ---------- header ---------- */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--night)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:rgba(7,19,15,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--night-line);color:var(--night-fg)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.1}
+.brand-txt b{font-family:var(--latin);letter-spacing:.22em;font-size:.95rem;font-weight:700}
+.brand-txt small{font-size:.72rem;color:var(--night-muted);letter-spacing:.04em}
+.links{display:flex;gap:30px;align-items:center}
+.links a{text-decoration:none;color:var(--night-muted);font-size:.96rem;transition:color .2s}
+.links a:hover{color:var(--night-fg)}
+.links .cta{color:var(--night);background:var(--gold);padding:8px 18px;border-radius:4px;font-weight:600}
+.links .cta:hover{color:var(--night);background:var(--gold-soft)}
+@media (max-width:820px){.links a:not(.cta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--night);color:var(--night-fg);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;
+  background-image:linear-gradient(var(--night-line) 1px,transparent 1px),linear-gradient(90deg,var(--night-line) 1px,transparent 1px);
+  background-size:72px 72px;mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 70% at 70% 40%,#000 20%,transparent 75%);opacity:.55}
+.hero::after{content:"";position:absolute;z-index:-1;width:900px;height:900px;right:-260px;top:-320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,162,74,.22),rgba(15,77,57,.18) 45%,transparent 70%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-80px,60px)}}
+.hero-in{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center;padding-block:96px 72px}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.6rem);font-weight:700;letter-spacing:-.01em;margin-top:22px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{color:var(--night-muted);font-size:1.18rem;max-width:32em;margin:24px 0 36px;font-weight:300}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:4px;font-weight:600;text-decoration:none;font-family:var(--body);font-size:1rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--night)}
+.btn.gold:hover{background:var(--gold-soft)}
+.btn.line{border-color:rgba(255,255,255,.28);color:var(--night-fg);background:transparent}
+.btn.line:hover{border-color:var(--gold);color:var(--gold-soft)}
+.btn svg{width:16px;height:16px}
+
+/* hero directory */
+.dir{border:1px solid var(--night-line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border-radius:10px;padding:10px 26px;backdrop-filter:blur(6px)}
+.dir-h{display:flex;justify-content:space-between;font-family:var(--latin);font-size:.7rem;letter-spacing:.24em;color:var(--night-muted);padding:16px 0 10px;border-bottom:1px solid var(--night-line)}
+.dir a{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:18px 0;text-decoration:none;border-bottom:1px solid var(--night-line);transition:padding .25s}
+.dir a:last-child{border-bottom:0}
+.dir a:hover{padding-left:8px}
+.dir .ic{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;border:1px solid var(--night-line);color:var(--gold)}
+.dir .ic svg{width:20px;height:20px}
+.dir b{display:block;font-family:var(--latin);font-size:.86rem;letter-spacing:.14em;font-weight:600}
+.dir small{color:var(--night-muted);font-size:.9rem}
+.dir .arr{color:var(--night-muted);transition:color .2s,transform .2s}
+.dir a:hover .arr{color:var(--gold);transform:translateX(4px)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--night-line)}
+.stats div{padding:28px 0 32px;border-right:1px solid var(--night-line);padding-left:28px}
+.stats div:first-child{padding-left:0}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--latin);font-weight:300;font-size:clamp(2rem,4vw,2.9rem);line-height:1;color:var(--night-fg);font-variant-numeric:tabular-nums}
+.stats b sup{color:var(--gold);font-size:.45em;font-weight:600;margin-left:2px}
+.stats span{color:var(--night-muted);font-size:.92rem}
+@media (max-width:900px){.hero-in{grid-template-columns:1fr;gap:44px;padding-block:64px 48px}
+  .stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-right:0}.stats div:nth-child(3){padding-left:0;border-top:1px solid var(--night-line)}.stats div:nth-child(4){border-top:1px solid var(--night-line)}}
+
+/* ---------- sections ---------- */
+section{padding-block:104px}
+.sechead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.sechead h2{font-size:clamp(2rem,3.8vw,3rem);font-weight:700;margin-top:16px}
+.sechead p{color:var(--muted);margin:0;max-width:30em}
+@media (max-width:820px){section{padding-block:72px}.sechead{grid-template-columns:1fr;gap:16px;margin-bottom:40px}}
+
+/* ---------- companies ---------- */
+.cos{display:flex;flex-direction:column;gap:28px}
+.co{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:box-shadow .3s,transform .3s}
+.co:hover{box-shadow:0 24px 60px -28px rgba(7,19,15,.35);transform:translateY(-3px)}
+.co:nth-child(even) .visual{order:2}
+.visual{position:relative;min-height:300px;background:var(--night);color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate}
+.visual::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--c) 70%,transparent),transparent 60%),radial-gradient(circle at 10% 110%,color-mix(in srgb,var(--c) 45%,transparent),transparent 55%)}
+.visual::after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:36px 36px}
+.visual .big{width:72px;height:72px;border-radius:14px;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;background:rgba(255,255,255,.06)}
+.visual .big svg{width:34px;height:34px}
+.visual .word{font-family:var(--latin);font-weight:700;letter-spacing:.16em;font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.1}
+.visual .word small{display:block;font-weight:300;letter-spacing:.3em;font-size:.5em;opacity:.75;margin-top:8px}
+.body{padding:40px 44px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.body-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.body h3{font-size:1.9rem;font-weight:700}
+.body p{margin:0;color:var(--muted)}
+.svc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.svc li{display:flex;gap:10px;align-items:center;font-size:.98rem}
+.svc li::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--c);flex:none}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:18px;margin-top:auto;border-top:1px solid var(--line)}
+.meta .fact{font-family:var(--latin);font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.meta .fact b{color:var(--fg);font-weight:600}
+.go{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--c);text-decoration:none;font-size:.98rem}
+.go svg{width:16px;height:16px;transition:transform .2s}
+.go:hover svg{transform:translateX(4px)}
+.status{font-family:var(--latin);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;padding:5px 12px;border-radius:999px;font-weight:600;display:inline-flex;align-items:center;gap:7px}
+.status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.status.live{color:var(--agro);background:color-mix(in srgb,var(--agro) 12%,transparent)}
+.status.soon{color:var(--muted);background:color-mix(in srgb,var(--muted) 12%,transparent)}
+@media (max-width:860px){.co{grid-template-columns:1fr}.co:nth-child(even) .visual{order:0}.visual{min-height:200px;padding:28px}.body{padding:28px 24px}}
+@media (max-width:480px){.svc{grid-template-columns:1fr}}
+
+/* ---------- values (dark) ---------- */
+.dark{background:var(--night);color:var(--night-fg)}
+.dark .sechead p{color:var(--night-muted)}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--night-line)}
+.vals div{padding:40px 36px 8px 0;border-right:1px solid var(--night-line)}
+.vals div+div{padding-left:36px}
+.vals div:last-child{border-right:0}
+.vals .n{font-family:var(--latin);color:var(--gold);font-size:.8rem;letter-spacing:.2em}
+.vals h3{font-size:1.6rem;margin:14px 0 10px}
+.vals p{color:var(--night-muted);margin:0}
+@media (max-width:820px){.vals{grid-template-columns:1fr}.vals div,.vals div+div{padding:28px 0;border-right:0;border-bottom:1px solid var(--night-line)}}
+
+/* ---------- hub ---------- */
+.hub{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:center}
+.hub-col{display:flex;flex-direction:column;gap:20px}
+.node{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px 24px;position:relative;min-width:0}
+.node .t{font-family:var(--latin);font-size:.74rem;letter-spacing:.18em;font-weight:600;color:var(--c);margin-bottom:6px}
+.node p{margin:0;color:var(--muted);font-size:.98rem}
+.core{width:220px;height:220px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--night);color:var(--night-fg);position:relative;box-shadow:0 0 0 14px color-mix(in srgb,var(--gold) 10%,transparent),0 0 0 30px color-mix(in srgb,var(--gold) 5%,transparent)}
+.core b{font-family:var(--latin);letter-spacing:.22em;font-size:.9rem;display:block;margin-top:10px}
+.core small{color:var(--night-muted);font-size:.85rem}
+@media (max-width:900px){.hub{grid-template-columns:1fr}.core{margin:8px auto;width:180px;height:180px;order:-1}}
+
+/* ---------- partner band ---------- */
+.partner{background:linear-gradient(120deg,var(--brand),#0a3427);color:#fff;border-radius:14px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;position:relative;overflow:hidden}
+.partner::after{content:"";position:absolute;right:-80px;bottom:-120px;width:360px;height:360px;border-radius:50%;border:1px solid rgba(201,162,74,.35);box-shadow:0 0 0 40px rgba(201,162,74,.06),0 0 0 80px rgba(201,162,74,.04)}
+.partner h2{font-size:clamp(1.7rem,3.2vw,2.4rem);max-width:18em}
+.partner p{color:rgba(255,255,255,.75);margin:10px 0 0;max-width:34em}
+.partner .btn{position:relative;z-index:1}
+@media (max-width:600px){.partner{padding:36px 24px}}
+
+/* ---------- contact ---------- */
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:64px}
+@media (max-width:860px){.contact{grid-template-columns:1fr;gap:40px}}
+.contact h2{font-size:clamp(2rem,3.8vw,3rem);margin:16px 0 14px}
+.contact .intro{color:var(--muted);margin:0 0 32px}
+.crow{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.crow .ic{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--gold)}
+.crow .ic svg{width:20px;height:20px}
+.crow small{display:block;color:var(--muted);font-size:.85rem}
+.crow b{font-family:var(--latin);font-weight:600;font-size:1.02rem;word-break:break-all;user-select:all}
+form{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+@media (max-width:560px){form{grid-template-columns:1fr;padding:24px}}
+label{font-weight:500;font-size:.92rem;display:flex;flex-direction:column;gap:8px;color:var(--muted)}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--fg);padding:12px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{min-height:130px;resize:vertical}
+form .btn{background:var(--night);color:var(--night-fg);justify-self:start}
+:root[data-theme="dark"] form .btn{background:var(--gold);color:var(--night)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) form .btn{background:var(--gold);color:var(--night)}}
+.note{font-size:.86rem;color:var(--muted);margin:0}
+
+/* ---------- footer ---------- */
+footer{background:var(--night);color:var(--night-muted);padding-block:64px 32px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid var(--night-line)}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr}}
+.fgrid h4{font-family:var(--latin);color:var(--night-fg);font-size:.74rem;letter-spacing:.22em;font-weight:600;margin:0 0 16px}
+.fgrid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.fgrid a{text-decoration:none}.fgrid a:hover{color:var(--gold)}
+.fgrid p{margin:16px 0 0;max-width:26em;font-size:.95rem}
+.fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:.86rem;font-family:var(--latin)}
+footer .brand{color:var(--night-fg)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{animation:none!important;transition:none!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 29V12l10 11 10-11v17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-it" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-market" viewBox="0 0 24 24"><path d="M3 20h18M5 20V10m4 10V6m4 14v-8m4 8V8m4 12V4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-agro" viewBox="0 0 24 24"><path d="M12 21V10M12 10c0-4 3-7 8-7 0 5-3 8-8 7zM12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 6.5 7 5.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-tomtom" viewBox="0 0 24 24"><path d="M4 16l2-7a2 2 0 012-1.5h8A2 2 0 0118 9l2 7M4 16h16M4 16v3m16-3v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.5" cy="19" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.5" cy="19" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-estate" viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13M4 21h16M10 21v-6h4v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-construction" viewBox="0 0 24 24"><path d="M4 21h16M6 21V10m12 11V10M6 10h12M9 10V6h6v4M12 6V3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="MADINA GROUP হোম">
+      <svg width="38" height="38" style="color:var(--gold)" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="brand-txt"><b>MADINA GROUP</b><small>মাদিনা গ্রুপ</small></span>
+    </a>
+    <nav class="links" aria-label="প্রধান মেনু">
+      <a href="#companies">প্রতিষ্ঠানসমূহ</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
+      <a href="#together">আমাদের শক্তি</a>
+      <a href="#board">পরিচালনা বোর্ড</a>
+      <a class="cta" href="#contact">যোগাযোগ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-in">
+        <div>
+          <span class="kicker">Dubai · Bangladesh</span>
+          <h1>আস্থার এক নাম,<br><em>বহু প্রতিষ্ঠান</em></h1>
+          <p class="lead">প্রযুক্তি, বাজার তথ্য, কৃষি উৎপাদন আর অনলাইন বাণিজ্য। মাদিনা গ্রুপ বাংলাদেশের মানুষের প্রতিদিনের প্রয়োজনে কাজ করা একটি বহুমুখী ব্যবসায়িক প্রতিষ্ঠান।</p>
+          <div class="btns">
+            <a class="btn gold" href="#companies">প্রতিষ্ঠানসমূহ দেখুন <svg><use href="#i-arrow"/></svg></a>
+            <a class="btn line" href="#contact">অংশীদার হোন</a>
+          </div>
+        </div>
+        <nav class="dir" aria-label="প্রতিষ্ঠানের তালিকা" id="dir">
+          <div class="dir-h"><span>OUR COMPANIES</span><span id="dirCount">04</span></div>
+        </nav>
+      </div>
+      <div class="stats">
+        <div><b>০৫</b><span>সহযোগী প্রতিষ্ঠান</span></div>
+        <div><b>০২</b><span>দেশে কার্যক্রম</span></div>
+        <div><b>৬৪</b><span>জেলায় বাজার তথ্য</span></div>
+        <div><b>২৪/৭</b><span>অনলাইন সেবা</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="companies">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="kicker">Our Companies</span><h2>আমাদের সহযোগী প্রতিষ্ঠানসমূহ</h2></div>
+        <p>প্রতিটি প্রতিষ্ঠান নিজ নিজ ক্ষেত্রে বিশেষজ্ঞ। একই মূল্যবোধ আর একই মানদণ্ডে পরিচালিত।</p>
+      </div>
+      <div class="cos" id="cos"></div>
+    </div>
+  </section>
+
+  <section id="about" class="dark">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="kicker">About Us</span><h2>আমরা কারা</h2></div>
+        <p>মাদিনা গ্রুপ দুবাই ও বাংলাদেশ জুড়ে কাজ করা একটি ক্রমবর্ধমান ব্যবসায়িক গ্রুপ। আমরা এমন সেবা গড়ি যা কৃষক, ব্যবসায়ী আর সাধারণ ক্রেতা সবার কাজে লাগে।</p>
+      </div>
+      <div class="vals">
+        <div><span class="n">MISSION</span><h3>আমাদের লক্ষ্য</h3><p>ন্যায্য দাম, মানসম্মত পণ্য আর সহজ প্রযুক্তি সাধারণ মানুষের হাতের নাগালে পৌঁছে দেওয়া।</p></div>
+        <div><span class="n">VISION</span><h3>আমাদের স্বপ্ন</h3><p>বাংলাদেশের প্রতিটি উপজেলায় পৌঁছানো একটি বিশ্বস্ত ও আধুনিক ব্যবসায়িক গ্রুপ হয়ে ওঠা।</p></div>
+        <div><span class="n">VALUES</span><h3>আমাদের মূল্যবোধ</h3><p>সততা, স্বচ্ছ লেনদেন, সময়মতো সেবা আর গ্রাহকের প্রতি দায়বদ্ধতা।</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="together">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="kicker">One Group</span><h2>একসাথে আমাদের শক্তি</h2></div>
+        <p>আমাদের প্রতিষ্ঠানগুলো আলাদা হলেও একে অপরের পরিপূরক। এক প্রতিষ্ঠানের শক্তি অন্যটিকে এগিয়ে নেয়।</p>
+      </div>
+      <div class="hub">
+        <div class="hub-col">
+          <div class="node" style="--c:var(--it)"><div class="t">MADINA IT</div><p>গ্রুপের সব ওয়েবসাইট ও ডিজিটাল ব্যবস্থা তৈরি ও পরিচালনা করে।</p></div>
+          <div class="node" style="--c:var(--market)"><div class="t">MADINA MARKET</div><p>সারা দেশের বাজার দর দিয়ে ন্যায্য দাম নির্ধারণে সাহায্য করে।</p></div>
+        </div>
+        <div class="core"><div><svg width="44" height="44" style="color:var(--gold)" aria-hidden="true"><use href="#i-logo"/></svg><b>MADINA</b><small>এক গ্রুপ, এক আস্থা</small></div></div>
+        <div class="hub-col">
+          <div class="node" style="--c:var(--agro)"><div class="t">MADINA AGRO</div><p>নিজস্ব খামারের মাছ, দুধ ও কৃষিপণ্য সরবরাহ করে।</p></div>
+          <div class="node" style="--c:var(--shop)"><div class="t">KHUCHRA BAZAR ONLINE</div><p>গ্রুপের পণ্য সরাসরি ক্রেতার ঘরে পৌঁছে দেয়।</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="board">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="kicker">Management Board</span><h2>পরিচালনা বোর্ড</h2></div>
+        <p>মাদিনা গ্রুপের পরিচালনা বোর্ডের সদস্যবৃন্দ।</p>
+      </div>
+      <div class="vals" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+        <div><span class="n">CHAIRMAN</span><h3>আরিশা জান্নাত</h3><p>চেয়ারম্যান</p></div>
+        <div><span class="n">VICE CHAIRMAN</span><h3>মাদিহা জান্নাত</h3><p>ভাইস চেয়ারম্যান</p></div>
+        <div><span class="n">MANAGING DIRECTOR</span><h3>আদিবা জান্নাত</h3><p>ব্যবস্থাপনা পরিচালক</p></div>
+        <div><span class="n">DIRECTOR</span><h3>দিনা জান্নাত</h3><p>পরিচালক</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="partner">
+      <div>
+        <h2>আমাদের সাথে ব্যবসায়িক অংশীদার হোন</h2>
+        <p>বিনিয়োগ, সরবরাহ, পরিবেশক বা নতুন প্রকল্প নিয়ে আলোচনা করতে আমাদের সাথে যোগাযোগ করুন।</p>
+      </div>
+      <a class="btn gold" href="#contact">আলোচনা শুরু করুন <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <span class="kicker">Contact</span>
+        <h2>যোগাযোগ করুন</h2>
+        <p class="intro">যেকোনো প্রতিষ্ঠান, অংশীদারিত্ব বা চাকরি সম্পর্কে জানতে আমাদের লিখুন। আমরা দ্রুত উত্তর দিই।</p>
+        <div class="crow"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>ফোন / WhatsApp</small><b>+91 7502713138</b></div></div>
+        <div class="crow"><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>ইমেইল</small><b>khuchrabazaronline@gmail.com</b></div></div>
+        <div class="crow"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><small>কার্যালয়</small><b style="font-family:var(--body)">সাজাপুর, জকিগঞ্জ, সিলেট</b></div></div>
+      </div>
+      <form id="cform" novalidate>
+        <label for="cname">আপনার নাম<input id="cname" placeholder="যেমন: রহিম উদ্দিন"></label>
+        <label for="cphone">মোবাইল নম্বর<input id="cphone" inputmode="tel" placeholder="01XXXXXXXXX"></label>
+        <label class="full" for="cco">বিষয়
+          <select id="cco">
+            <option>মাদিনা গ্রুপ (সাধারণ)</option>
+            <option>ব্যবসায়িক অংশীদারিত্ব</option>
+            <option>মাদিনা আইটি</option>
+            <option>মাদিনা মার্কেট</option>
+            <option>মাদিনা অ্যাগ্রো</option>
+            <option>খুচরা বাজার অনলাইন</option>
+            <option>মাদিনা টমটম</option>
+            <option>চাকরি</option>
+          </select>
+        </label>
+        <label class="full" for="cmsg">বার্তা<textarea id="cmsg" placeholder="আপনার প্রশ্ন বা প্রস্তাব লিখুন"></textarea></label>
+        <button class="btn full" type="submit">WhatsApp-এ পাঠান <svg><use href="#i-arrow"/></svg></button>
+        <p class="note full" id="cnote">বাটনে চাপলে আপনার বার্তাসহ WhatsApp খুলবে।</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="#top"><svg width="38" height="38" style="color:var(--gold)" aria-hidden="true"><use href="#i-logo"/></svg><span class="brand-txt"><b>MADINA GROUP</b><small>মাদিনা গ্রুপ</small></span></a>
+        <p>প্রযুক্তি, বাজার, কৃষি ও অনলাইন বাণিজ্যে এক বিশ্বস্ত নাম।</p>
+      </div>
+      <div><h4>COMPANIES</h4><ul id="fcos"></ul></div>
+      <div><h4>GROUP</h4><ul>
+        <li><a href="#about">আমাদের সম্পর্কে</a></li>
+        <li><a href="#together">আমাদের শক্তি</a></li>
+        <li><a href="#contact">অংশীদারিত্ব</a></li>
+        <li><a href="#contact">যোগাযোগ</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot"><span>© <span id="yr">2026</span> MADINA GROUP. All rights reserved.</span><span>Dubai · Bangladesh</span></div>
+  </div>
+</footer>
+
+<script>
+/* নতুন প্রতিষ্ঠান যোগ করতে এই তালিকায় একটা অংশ যোগ করুন। url খালি থাকলে "শীঘ্রই আসছে" দেখাবে। */
+const WHATSAPP = "917502713138";
+const companies = [
+  { id:"it", logo:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAFLUlEQVR4nO3br44kVRjG4R6ybjSYFZugyAgSgkeg9wKAuQQCCYJwBQjUir2GIZhVOBIsDskYBJJkEwRi9KA6GWb6T3X1qTr11vc8cmayfZJTv/5OddduNgAAAFDDRe8FjHV5dX3few2sx93tTWQLEYsWKz0kRL3IBQqWJVpi0ItakHBJsKSQuy9EtCTrHXO3Fxcua9Ir5NlfVLis2dwhvzPni4mXtZv7Gp/l3UK4VDTHNJ58AouXqua49icNWLxUN3UDk4x44cJTUxypm09g8cJuU7TRNGDxwmGtG2kWsHhhmJatNAlYvHCaVs2cHbB4YZwW7ZwVsHjhPOc2NOujlEBbowM2faGNc1oaFbB4oa2xTZ0csHhhGmPacg8MwU4K2PSFaZ3a2OCAxQvzOKU1R2gINihg0xfmNbQ5ExiCHQ3Y9IU+hrRnAkMwAUOwgwE7PkNfxxo0gSHY3oBNX1iGQy2awBBMwBBMwBBsZ8Duf2FZ9jVpAkMwAUMwAUMwAUOwJwH7AAuWaVebJjAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEEzAEe9Z7AZW8eP7u5o9fXg3++7f//Lt5/5Mvd/7up9ffbF5++nGrpU3q869fbX7+9ffey1glExiCCRiCCRiCCRiCCRiCCRiCCRiCCRiCeZAj1GdfDX8g5LEPP3ix+e3N94P//s+//t589PLb0a/HdExgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCHbx+AeXV9f3PRYCHHd3e/O/Zk1gCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCCZgCPas9wKW4O0PP/ZeAiO9990XvZfQVemAhZtvu4dVQy57hBbvulTdz5IBV93stau4ryUDhrUoF3DFd+lKqu1vuYBhTQQMwQQMwQQMwcoFXPUL/yqq7W+5gGFNSgZc7V26ior7WjLgzabmZq9Z1f0s/Z8Ztpte7cv/Naka7lbpgLeqXwTkKnuEhjUQMAQTMAQTMAQTMAQTMAQTMAQTMAQTMAQTMAR7EvDd7c1Fj4UAh+1q0wSGYAKGYAKGYAKGYDsD9kEWLMu+Jk1gCCZgCCZgCLY3YPfBsAyHWjSBIdjBgE1h6OtYgyYwBBMwBDsasGM09DGkPRMYgg0K2BSGeQ1tzgSGYIMDNoVhHqe0dtIEFjFM69TGHKEh2MkBm8IwjTFtjZrAIoa2xjY1+ggtYmjjnJbcA0OwswI2heE85zZ09gQWMYzTop0mR2gRw2laNdPsHljEMEzLVpp+iCViOKx1I80/hRYx7DZFG5PGdnl1fT/lvw8Jphxqk34PbBpT3dQNTP4gh4ipao5rf9a4HKmpYM6hNeujlKYxazf3Nd4tKNOYNek1nLpPRCGTrPepsnvAD4mZBL2jfWgxC3lIyCzRksLdWtyCdhE0PSwx2McWv8B9RE1LCbECAABAZf8BdMgcFQYpc3QAAAAASUVORK5CYII=", en:"MADINA IT", bn:"মাদিনা আইটি", tagline:"TECHNOLOGY", color:"--it", raw:"#3b5bdb",
+    short:"ওয়েবসাইট ও ডিজিটাল সেবা",
+    text:"ব্যবসা ও প্রতিষ্ঠানের জন্য আধুনিক ওয়েবসাইট, অনলাইন সেবা আর পূর্ণাঙ্গ ডিজিটাল সমাধান।",
+    svc:["ওয়েবসাইট তৈরি","ই-কমার্স সমাধান","অনলাইন সেবা","ডিজিটাল মার্কেটিং"],
+    fact:"<b>গ্রুপের সব প্ল্যাটফর্ম</b> মাদিনা আইটির তৈরি", url:"https://madina-it.github.io/" },
+  { id:"market", logo:"data:image/png;base64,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", en:"MADINA MARKET", bn:"মাদিনা মার্কেট", tagline:"MARKET INTELLIGENCE", color:"--market", raw:"#b7862a",
+    short:"বাজার তালিকা ও বাজার দর",
+    text:"বাংলাদেশের প্রতিটি বিভাগ, জেলা ও উপজেলার বাজারের তালিকা এবং নিয়মিত হালনাগাদ বাজার দর।",
+    svc:["নির্মাণ সামগ্রী","নিত্যপ্রয়োজনীয় পণ্য","কৃষি ও খাদ্যপণ্য","সেবার মজুরি"],
+    fact:"<b>৮</b> বিভাগ · <b>৬৪</b> জেলা · <b>৪৯৫</b> উপজেলা", url:"https://madina-market.github.io/" },
+  { id:"agro", logo:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAJr0lEQVR4nO3dzW9U1xmA8XdmbGODbWJDMKYxjhns2mMIEc1AQo0xLbTExY6iSl1nlUVWWbHMthJ/QjdVpe7bkLaBfJQooaVAg1qK+XCakECCFCqLjxhKCPZkk4kAezzn3jn3nvPOeX47zJ07Rxo/fo/vfFgEAAAAAIAwZFwvIK7hg5Ml12tA/Zg6cEhlCyoWTaxwQUPUXi6QYOEjH4P2akGECw18Ctn5QogWmrmO2dmdEy7qiauQU79TwkU9SzvkbJp3Rryod2l/j6fy04JwEaI0pnHiE5h4Eao0vvcTDZh4EbqkG0hkxBMusFASW2rrE5h4gcUl0YbVgIkXWJrtRqwFTLyAGZutWAmYeIFobDVTc8DEC8Rjo52aAiZeoDa1NpTqSykB2BU7YKYvYEctLcUKmHgBu+I2FTlg4gWSEactfgcGFIsUMNMXSFbUxowDJl4gHVFaYwsNKGYUMNMXSJdpc0xgQLGqATN9ATdM2mMCA4oRMKDYkgGzfQbcqtYgExhQrGLATF/AD0u1yAQGFCNgQDECBhRbNGB+/wX8UqlJJjCgGAEDihEwoBgBA4otCJgLWICfFmuTCQwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGINrheA2rz2s1fkV1t+Hvl2JSnJvt+8LF/cvJbAqpAWJrBiTblG2ffDH8e6bUYyMlHYbXlFSBsBKza2sSjtza2xbz8xPGZvMXCCgBWbHP5JTbfv7VgnW9YNWloNXCBgpTpa2mWkb2vN53lhmG20ZgSs1PjQqDRkczWfZ9/giDTmuJapFQEr9cKm2rbPZe3NrTKW32blXEgfASuUX9Ujha68tfNNso1Wi4AVsjV9y3Zu+JF0LF9p9ZxIBwErk81kZH9hl9VzNmRzMj640+o5kQ4CVmZ77xZZ07rK+nltT3Wkg4CVifK0z6krZ2W+VDI6ttCVl/yqnrjLgiMErMjypmb5af+zxsf//sM35PQX54yP52KWPgSsyN6BHdLS2Gx07Oy9O/LBJx/KkQvHjM+/vzAm2Uwm7vLgAAErEmVCHv3ohNyb+0bemv67zJfmjW7T1bZKtq9/Ku7y4AABK7G2bbUUezYbH//md5N35vYN+eeVKePbsY3WhYCVmBjebby9vXV3Vo5/9q/v/334ovk2es/Ac7K8yWybDvcIWInJCG/9e/ejf8g3c/e///fb08eNt9Etjc2yd2BH1OXBEQJWYHN3v/R1PmF8/JuPXLi6fuemnLj8H+Pbs43Wg4AViPK+3+v/vyUnLp9Z8PXDFz4wPkexZ7OsbVttfDzcIWDPNWRzsm9wxPj4t6ePy9z83IKvv1Ph64vJZjJ8WocSBOy5XfmidLS0Gx9f6Xnfm3dn5fhn/zY+D9toHQjYc1FCmrl9Q05dOVvx/49EuBrd1/mEbFrbb3w83CBgj61sbpXRDc8YH1/tRRvvTD98dboaprD/CNhj40OjkT7uptqFqq++vv3Q88Mm92/jY3uQHAL2WJSrz9dmZ+T05+erHvfoU0xLeaylTXbli8bHI30E7KknO9bJ5m7z30GPXPyblKT6WwfLr5E2xTbabwTsqahvsD9sOFln792RY5dOG593dMMzsrKGD49HsgjYQxnJyP7CmPHxV29dkzNXp42Pj/IWw8Zcgzw/NGp8PNJFwB4qrt8k3e2PGx//luH2uezoxyfl6/v3jI9nG+0vPtHbQ1GDean4orxUfDGh1Yg81T0gT3ask0+vX03sPhAPE9gzzY3LvHw30CQfeuclAvbMnv7nZEVTi+tlLDBRGJOM8HE7viFgz/j6x8a62x+X4vpNrpeBRxCwR9a0dsr23i2ul1ERF7P8Q8Ae8f1TIfcO7JDmxmWul4EHELBHfH8P7oqmFtkT4XOpkTwC9kShKy/9q3tdL6MqttF+IWBPaAnj2d6nZU1rp+tl4Du8kMMDuWxOxiO+XPGXv3tVLl67ZOX+fz3+qkwY/gDJZjLyi8Iu+e3JP1i5b9SGCeyBnX1bpTPC3+ed/t+n1uIVETk0dTTS8Vp2CyEgYA9Eed+viMgfz75r9f5PXD4jX341Y3x8/+peKXTlra4B8RCwY23LVsjYRvM3zc/Nz8mfz79vdQ3zpZL86dx7kW7DFPYDATv2/OCINOUajY8/dum0zNy+YX0dr0/9NdLx40OjkuPjdpwjYMeibp+jhmbqk5nP5dyXHxsf37l8pYz0bU1kLTBHwA71PLZWnv7BoPHxt+7Oynv/PZXYel4/G+2HA9to9wjYoajT9/CFY5E+zyqqv5x/X+4b/vUGEZHdG7dJ27IVia0H1S144e3wwUnzj3YAkKqpA4ceapYJDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiBAwo1uB6AT44OfSG6yUgpm3nJ1wvwamgAyZc/cqPYaghB7uFJt76EurjGWTAoT7Y9S7ExzXIgIF6EVzAIf6UDkloj29wAQP1hIABxQgYUIyAAcWCCzjUJ/xDEdrjG1zAQD0JMuDQfkqHIsTHNciARcJ8sOtZqI9n0G9mKD/ooT35X09CDbcs6IDLQv8mgF7BbqGBekDAgGIEDChGwIBiBAwoRsCAYgQMKEbAgGIEDChGwIBiCwKeOnAo42IhAJa2WJtMYEAxAgYUI2BAMQIGFFs0YC5kAX6p1CQTGFCMgAHFCBhQrGLA/B4M+GGpFpnAgGJLBswUBtyq1iATGFCMgAHFqgbMNhpww6Q9JjCgmFHATGEgXabNMYEBxYwDZgoD6YjSWqQJTMRAsqI2xhYaUCxywExhIBlx2oo1gYkYsCtuU7G30EQM2FFLS/wODChWU8BMYaA2tTZU8wQmYiAeG+1Y2UITMRCNrWas/Q5MxIAZm61YvYhFxMDSbDdi/So0EQOLS6KNRGMbPjhZSvL8gAZJDrVEnwdmGiN0STeQ+As5iBihSuN7P9W42FIjBGkOrVRfSsk0Rr1L+3vcWVBMY9QTV8PJ+UQkZGjmelfpPOAHETM0cB3tg7xZyIMIGT7yKdwy7xa0GIKGCz4G+yjvF1gJUcMmDbECAAAAABCybwFtGjfq5ir5iQAAAABJRU5ErkJggg==", en:"MADINA AGRO", bn:"মাদিনা অ্যাগ্রো", tagline:"AGRICULTURE", color:"--agro", raw:"#2b8a4e",
+    short:"কৃষি, মৎস্য ও খামার",
+    text:"নিরাপদ কৃষিপণ্য উৎপাদন, আধুনিক পদ্ধতিতে মাছ চাষ আর গরুর খামার।",
+    svc:["কৃষিপণ্য উৎপাদন","মাছ চাষ","গরুর খামার","পাইকারি সরবরাহ"],
+    fact:"<b>খামার থেকে</b> সরাসরি ক্রেতার কাছে", url:"" },
+  { id:"shop", logo:"data:image/png;base64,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", en:"KHUCHRA BAZAR", bn:"খুচরা বাজার অনলাইন", tagline:"E-COMMERCE", color:"--shop", raw:"#c2456d",
+    short:"অনলাইন শপিং",
+    text:"দুবাই থেকে সরাসরি সংগ্রহ করা মানসম্মত পণ্য বাংলাদেশে ক্রেতার ঘরে পৌঁছে দেওয়া অনলাইন শপ।",
+    svc:["ফ্যাশন ও পোশাক","স্কিন কেয়ার","মা ও শিশু","bKash পেমেন্ট"],
+    fact:"<b>দুবাই → বাংলাদেশ</b> হোম ডেলিভারি", url:"https://khuchrabazaronline.github.io/" }  ,
+  { id:"tomtom", logo:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAFEUlEQVR4nO3bO24sVRSG0Ta6IyAgA+c3YgwIcsZAS0QMAYlREKFmBqQESIyBjPBKzhAZIzBRS752P+pxqk79tdcKLcu9paqv9+mHDwcAAACo4aH3AFM9no7PvWdgP56Op8gWIoYWKz0kRL3JAQXLFm0x6E0NJFwSbCnk7oOIlmS9Y+724MJlT3qFvPqDCpc9WzvkT9Z8MPGyd2vf46s8WwiXitbYxotvYPFS1Rr3/qIBi5fqlm5gkRUvXHhriSN18w0sXrhsiTaaBixeuK11I80CFi8M07KVJgGLF8Zp1czsgMUL07RoZ1bA4oV55ja06lcpgbYmB2z7QhtzWpoUsHihralNjQ5YvLCMKW15DQzBRgVs+8KyxjY2OGDxwjrGtOYIDcEGBWz7wrqGNmcDQ7C7Adu+0MeQ9mxgCCZgCHYzYMdn6OtegzYwBLsasO0L23CrRRsYggkYggkYgl0M2Otf2JZrTdrAEEzAEEzAEEzAEOxNwN7Agm261KYNDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMHe9R4gzS9f/3D45osve48xyPd//nz44+mvyJkZxgaGYAKGYAKGYAKGYAKGYAKGYAKGYAKGYA+vf/B4Oj73GKSC959+fvj9258G//6H//45fPXbjwtOdF/izHv2dDx91KwNDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEEDMEeXv/g8XR87jEIcN/T8fRRszYwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBBMwBHvXe4At+PuzX3uPwETv//2u9whdlQ5YuPnO17BqyGWP0OLdl6rXs2TAVS/23lW8riUDhr0oF3DFZ+lKql3fcgHDnggYggkYggkYgpULuOoH/lVUu77lAoY9KRlwtWfpKipe15IBHw41L/aeVb2epf+Z4XzRq334vydVwz0rHfBZ9ZuAXGWP0LAHAoZgAoZgAoZgAoZgAoZgAoZgAoZgAoZgAoZgbwJ+Op4eegwC3HapTRsYggkYggkYggkYgl0M2BtZsC3XmrSBIZiAIZiAIdjVgL0Ohm241aINDMFuBmwLQ1/3GrSBIZiAIdjdgB2joY8h7dnAEGxQwLYwrGtoczYwBBscsC0M6xjT2qgNLGJY1tjGHKEh2OiAbWFYxpS2Jm1gEUNbU5uafIQWMbQxpyWvgSHYrIBtYZhnbkOzN7CIYZoW7TQ5QosYxmnVTLPXwCKGYVq20vRNLBHDba0baf4utIjhsiXaWDS2x9Pxecm/DwmWXGqLfg5sG1Pd0g0s/kUOEVPVGvf+qnE5UlPBmktr1a9S2sbs3dr3eLegbGP2pNdy6r4RhUyy3qfK7gG/JGYS9I72pc0M8pKQ2aIthXu2uYEuETQ9bDHY1zY/4DWipqWEWAEAAKCy/wFjYCVN/iuPWwAAAABJRU5ErkJggg==", en:"MADINA TOMTOM", bn:"মাদিনা টমটম", tagline:"TRANSPORT", color:"--tomtom", raw:"#1f9d63",
+    short:"টমটম যাতায়াত সেবা",
+    text:"সিলেট জেলার টমটম চালকদের এক ছাতার নিচে এনে যাত্রীদের সহজে চালক খোঁজা ও ভাড়া জানার ব্যবস্থা।",
+    svc:["চালক খুঁজুন","ভাড়ার ধারণা","রিজার্ভ বুকিং","স্ট্যান্ড তথ্য"],
+    fact:"<b>জকিগঞ্জ</b> থেকে শুরু", url:"" }
+];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bnNum = n => String(n).padStart(2,"0");
+
+document.getElementById("dirCount").textContent = bnNum(companies.length);
+document.getElementById("dir").insertAdjacentHTML("beforeend", companies.map(c => `
+  <a href="#co-${c.id}">
+    <span class="ic">${c.logo?`<img src="${c.logo}" alt="" style="width:30px;height:30px;border-radius:8px">`:`<svg><use href="#i-${c.id}"/></svg>`}</span>
+    <span><b>${esc(c.en)}</b><small>${esc(c.short)}</small></span>
+    <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
+  </a>`).join(""));
+
+document.getElementById("cos").innerHTML = companies.map(c => `
+  <article class="co" id="co-${c.id}" style="--c:var(${c.color})">
+    <div class="visual" style="--c:${c.raw}">
+      <span class="big">${c.logo?`<img src="${c.logo}" alt="${esc(c.en)} logo" style="width:84px;height:84px;border-radius:20px">`:`<svg><use href="#i-${c.id}"/></svg>`}</span>
+      <div class="word">${esc(c.en)}<small>${esc(c.tagline)}</small></div>
+    </div>
+    <div class="body">
+      <div class="body-top"><h3>${esc(c.bn)}</h3><span class="status ${c.url ? "live" : "soon"}">${c.url ? "Live" : "Coming soon"}</span></div>
+      <p>${esc(c.text)}</p>
+      <ul class="svc">${c.svc.map(s => `<li>${esc(s)}</li>`).join("")}</ul>
+      <div class="meta">
+        <span class="fact">${c.fact}</span>
+        ${c.url ? `<a class="go" href="${esc(c.url)}" target="_blank" rel="noopener">ওয়েবসাইট দেখুন <svg><use href="#i-arrow"/></svg></a>` : `<a class="go" href="#contact">বিস্তারিত জানুন <svg><use href="#i-arrow"/></svg></a>`}
+      </div>
+    </div>
+  </article>`).join("");
+
+document.getElementById("fcos").innerHTML = companies.map(c => `<li><a href="#co-${c.id}">${esc(c.bn)}</a></li>`).join("");
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+document.getElementById("cform").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const note = document.getElementById("cnote");
+  if (!v("cname") || !v("cmsg")) { note.textContent = "নাম আর বার্তা দুটোই লিখুন, তারপর আবার চাপুন।"; return; }
+  const text = `আসসালামু আলাইকুম, আমি ${v("cname")}${v("cphone") ? " (" + v("cphone") + ")" : ""}।\nবিষয়: ${v("cco")}\n\n${v("cmsg")}`;
+  const a = document.createElement("a");
+  a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+  a.target = "_blank"; a.rel = "noopener";
+  document.body.appendChild(a); a.click(); a.remove();
+  note.textContent = "WhatsApp না খুললে উপরের নম্বরে সরাসরি বার্তা পাঠান।";
+});
+</script>

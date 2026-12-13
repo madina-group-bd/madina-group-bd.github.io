@@ -58,6 +58,23 @@ a{color:#0b2a5b;font-weight:700}
     <div id="list"><p class="meta">লোড হচ্ছে…</p></div>
     <div class="msg" id="panelMsg"></div>
   </section>
+  <section class="card" id="editCard" style="display:none">
+    <h2 style="margin-top:0">ওয়েবসাইট বদলান</h2>
+    <p class="meta">যোগাযোগ, পরিচালনা বোর্ড আর প্রতিটি কোম্পানির নাম, বিবরণ ও লিংক বদলে সংরক্ষণ করুন।</p>
+    <h3>যোগাযোগ</h3>
+    <label>ফোন / WhatsApp</label><input data-text="phone" value="+91 7502713138">
+    <label>ইমেইল</label><input data-text="email" value="khuchrabazaronline@gmail.com">
+    <label>কার্যালয়</label><input data-text="office" value="সাজাপুর, জকিগঞ্জ, সিলেট">
+    <h3>পরিচালনা বোর্ড</h3>
+    <label>চেয়ারম্যান</label><input data-text="board0" value="আরিশা জান্নাত">
+    <label>ভাইস চেয়ারম্যান</label><input data-text="board1" value="মাদিহা জান্নাত">
+    <label>ব্যবস্থাপনা পরিচালক</label><input data-text="board2" value="আদিবা জান্নাত">
+    <label>পরিচালক</label><input data-text="board3" value="দিনা জান্নাত">
+    <h3>কোম্পানিসমূহ</h3>
+    <div id="companyFields"></div>
+    <button id="saveContentBtn" class="gold">সব সংরক্ষণ করুন</button>
+    <div class="msg" id="editMsg"></div>
+  </section>
 </main>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
@@ -120,6 +137,54 @@ function loadList(){
   })
   .catch(function(e){$('list').innerHTML='<p class="meta">লোড হয়নি: '+esc(e.message)+'</p>'});
 }
+</script>
+<script>
+var MG_COMPANIES=[
+ {id:'it',en:'MADINA IT',bn:'মাদিনা আইটি',short:'ওয়েবসাইট ও ডিজিটাল সেবা',url:'https://madina-it.github.io/'},
+ {id:'market',en:'MADINA MARKET',bn:'মাদিনা মার্কেট',short:'বাজার তালিকা ও বাজার দর',url:'https://madina-market.github.io/'},
+ {id:'agro',en:'MADINA AGRO',bn:'মাদিনা অ্যাগ্রো',short:'কৃষি, মৎস্য ও খামার',url:''},
+ {id:'shop',en:'KHUCHRA BAZAR',bn:'খুচরা বাজার অনলাইন',short:'অনলাইন শপিং',url:'https://khuchrabazaronline.github.io/'},
+ {id:'tomtom',en:'MADINA TOMTOM',bn:'মাদিনা টমটম',short:'টমটম অ্যাপ — ভাড়া যাচাই ও চালক খোঁজা',url:''}
+];
+function buildEditor(cur){
+  cur=cur||{};var texts=cur.texts||{},cos=cur.companies||{};
+  document.querySelectorAll('[data-text]').forEach(function(el){
+    var k=el.getAttribute('data-text');if(texts[k])el.value=texts[k];
+  });
+  var h='';
+  MG_COMPANIES.forEach(function(c){
+    var o=Object.assign({},c,cos[c.id]||{});
+    h+='<div style="border-top:1px solid #e6ebf5;padding:12px 0"><strong>'+c.en+'</strong>'
+      +'<label>ইংরেজি নাম</label><input data-co="'+c.id+'" data-field="en" value="'+String(o.en).replace(/"/g,'&quot;')+'">'
+      +'<label>বাংলা নাম</label><input data-co="'+c.id+'" data-field="bn" value="'+String(o.bn).replace(/"/g,'&quot;')+'">'
+      +'<label>সংক্ষিপ্ত বিবরণ</label><input data-co="'+c.id+'" data-field="short" value="'+String(o.short).replace(/"/g,'&quot;')+'">'
+      +'<label>ওয়েবসাইট লিংক</label><input data-co="'+c.id+'" data-field="url" value="'+String(o.url).replace(/"/g,'&quot;')+'" placeholder="https://...">'
+      +'</div>';
+  });
+  document.getElementById('companyFields').innerHTML=h;
+}
+function loadEditor(){
+  db.collection('content').doc('main').get().then(function(doc){
+    var cur={};if(doc.exists&&doc.data().json){try{cur=JSON.parse(doc.data().json)}catch(e){}}
+    buildEditor(cur);
+  }).catch(function(){buildEditor({})});
+}
+document.getElementById('saveContentBtn').onclick=function(){
+  var texts={},companies={};
+  document.querySelectorAll('[data-text]').forEach(function(el){texts[el.getAttribute('data-text')]=el.value.trim()});
+  document.querySelectorAll('[data-co]').forEach(function(el){
+    var id=el.getAttribute('data-co');companies[id]=companies[id]||{};
+    companies[id][el.getAttribute('data-field')]=el.value.trim();
+  });
+  db.collection('content').doc('main').set({json:JSON.stringify({texts:texts,companies:companies}),updatedAt:firebase.firestore.FieldValue.serverTimestamp()})
+    .then(function(){setMsg('editMsg','সংরক্ষণ হয়েছে। ওয়েবসাইট রিফ্রেশ করলেই নতুন তথ্য দেখাবে।',true)})
+    .catch(function(e){setMsg('editMsg','সংরক্ষণ হয়নি: '+e.message,false)});
+};
+auth.onAuthStateChanged(function(user){
+  var admin=user&&user.email&&user.email.toLowerCase()===ADMIN_EMAIL;
+  document.getElementById('editCard').style.display=admin?'block':'none';
+  if(admin)loadEditor();
+});
 </script>
 </body>
 </html>

@@ -11,6 +11,14 @@
     svc:'বীজ ও সার, ফিশারি, গরুর খামার, কৃষি পরামর্শ',
     url:'https://madina-agro.github.io/'
   };
+  var SHOP={
+    en:'MADIBA STORE', bn:'মাদিবা স্টোর', tagline:'E-COMMERCE',
+    short:'অনলাইন শপিং — www.madiba.store',
+    text:'মানসম্মত পণ্য অনলাইনে অর্ডার করে ঘরে বসে পাওয়ার সুবিধা—ক্যাশ অন ডেলিভারি ও bKash পেমেন্টসহ মাদিবা স্টোর।',
+    svc:'ফ্যাশন ও পোশাক, স্কিন কেয়ার, মা ও শিশু, ক্যাশ অন ডেলিভারি',
+    fact:'<b>www.madiba.store</b> অনলাইন শপ',
+    url:'https://madiba.store'
+  };
   function withAgro(data){
     if(!data||typeof data!=='object'||Array.isArray(data)) data={};
     var cos=data.companies;
@@ -31,7 +39,24 @@
     });
     agro.url=AGRO.url; // canonical live link, never blank/"Coming soon"
     cos.agro=agro;
+    // Madiba Store rebrand is canonical: old Firestore shop fields
+    // (Khuchra Bazar name/url/images) must never override it.
+    var shop=(cos.shop&&typeof cos.shop==='object'&&!Array.isArray(cos.shop))?cos.shop:{};
+    Object.keys(SHOP).forEach(function(k){ shop[k]=SHOP[k]; });
+    delete shop.logo; delete shop.banner; delete shop.logo2;
+    cos.shop=shop;
     data.companies=cos;
+    if(data.texts&&typeof data.texts==='object'){
+      Object.keys(data.texts).forEach(function(k){
+        if(typeof data.texts[k]==='string'){
+          data.texts[k]=data.texts[k]
+            .replace(/khuchrabazaronline@gmail\.com/gi,'info@madiba.store')
+            .replace(/KHUCHRA BAZAR( ONLINE)?/gi,'MADIBA STORE')
+            .replace(/খুচরা বাজার অনলাইন/g,'মাদিবা স্টোর')
+            .replace(/খুচরা বাজার/g,'মাদিবা স্টোর');
+        }
+      });
+    }
     return data;
   }
   try{

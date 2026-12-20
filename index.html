@@ -425,7 +425,7 @@ document.getElementById("dirCount").textContent = bnNum(companies.length);
 document.getElementById("dir").insertAdjacentHTML("beforeend", companies.map(c => `
   <a href="#co-${c.id}">
     <span class="ic">${(c.logo2||c.logo)?`<img src="${c.logo2||c.logo}" alt="" style="width:30px;height:30px;border-radius:8px;object-fit:contain">`:`<svg><use href="#i-${c.id}"/></svg>`}</span>
-    <span><b>${esc(c.en)}</b><small>মাদিবা প্রতিষ্ঠান</small><small>${esc(c.short)}</small></span>
+    <span><b>${esc(c.en)}</b><small>মাদিবা প্রতিষ্ঠান</small> <small>${esc(c.short)}</small></span>
     <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg>
   </a>`).join(""));
 

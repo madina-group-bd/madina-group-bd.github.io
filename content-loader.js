@@ -1,10 +1,10 @@
 (function(){
-  // MADINA AGRO must always be present in the Firestore companies merge,
+  // MADIBA AGRO must always be present in the Firestore companies merge,
   // even if the saved content/main document predates it (or has url:"").
   // companies is keyed by id, so assigning companies.agro can never duplicate it.
   var AGRO={
-    en:'MADINA AGRO',
-    bn:'মাদিনা এগ্রো',
+    en:'MADIBA AGRO',
+    bn:'মাদিবা এগ্রো',
     tagline:'AGRICULTURE & FARMING',
     short:'বীজ, সার, ফিশারি ও গরুর খামার',
     text:'বীজ, সার, ফিশারি ও গরুর খামার—কৃষকের জন্য পণ্য, পরামর্শ আর অর্ডারের সুবিধা এক জায়গায়।',
@@ -46,14 +46,29 @@
     delete shop.logo; delete shop.banner; delete shop.logo2;
     cos.shop=shop;
     data.companies=cos;
+    // Madiba rename is canonical (2026-12-20): old Firestore/cache names
+    // must never override it. MADINA NEWS / মাদিনা নিউজ keep their name.
+    function rename(s){
+      return s
+        .replace(/MADINA(?! NEWS)/g,'MADIBA')
+        .replace(/Madina(?! News)/g,'Madiba')
+        .replace(/মাদিনা অ্যাগ্রো/g,'মাদিবা এগ্রো')
+        .replace(/মাদিনা(?! নিউজ)/g,'মাদিবা');
+    }
+    Object.keys(cos).forEach(function(id){
+      var c=cos[id];
+      if(c&&typeof c==='object') Object.keys(c).forEach(function(k){
+        if(typeof c[k]==='string'&&!/^https?:/.test(c[k])) c[k]=rename(c[k]);
+      });
+    });
     if(data.texts&&typeof data.texts==='object'){
       Object.keys(data.texts).forEach(function(k){
         if(typeof data.texts[k]==='string'){
-          data.texts[k]=data.texts[k]
+          data.texts[k]=rename(data.texts[k]
             .replace(/khuchrabazaronline@gmail\.com/gi,'info@madiba.store')
             .replace(/KHUCHRA BAZAR( ONLINE)?/gi,'MADIBA STORE')
             .replace(/খুচরা বাজার অনলাইন/g,'মাদিবা স্টোর')
-            .replace(/খুচরা বাজার/g,'মাদিবা স্টোর');
+            .replace(/খুচরা বাজার/g,'মাদিবা স্টোর'));
         }
       });
     }

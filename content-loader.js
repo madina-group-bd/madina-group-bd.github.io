@@ -45,6 +45,11 @@
     Object.keys(SHOP).forEach(function(k){ shop[k]=SHOP[k]; });
     delete shop.logo; delete shop.banner; delete shop.logo2;
     cos.shop=shop;
+    // Madina News animated logo is canonical in index.html (2026-12-20):
+    // old Firestore/cache MN logo must never override it.
+    var news=(cos.news&&typeof cos.news==='object'&&!Array.isArray(cos.news))?cos.news:{};
+    delete news.logo; delete news.banner; delete news.logo2;
+    cos.news=news;
     data.companies=cos;
     // Madiba rename is canonical (2026-12-20): old Firestore/cache names
     // must never override it. MADINA NEWS / মাদিনা নিউজ keep their name.
